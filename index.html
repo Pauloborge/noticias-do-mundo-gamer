@@ -1,0 +1,538 @@
+<!DOCTYPE html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>noticias do mundo gamer</title>
+    <style>
+        * {
+            font-family: "Roboto", sans-serif;
+        }
+     html, body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            width: 100vw;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            overflow-x: hidden;
+            background-color: #191a1a;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 15px;
+        }
+
+        li {
+            padding: 5px;
+        }
+        
+        a {
+            text-decoration: none;
+            color: #003f91;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        header {
+            background-color: #191a1a;
+            padding: 3px;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px;
+            border-radius: 0 0 10px 10px;
+
+        }
+
+        .logo {
+            color: #ffffffc4;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+            .links ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 15px;
+            }
+
+            .links li {
+            padding: 5px;
+                }
+
+            .links a {
+            text-decoration: none;
+            color: #003f91;
+            font-weight: 600;
+            font-size: 18px;
+            }
+
+            img {
+                width: 400px;
+                height: 250px;
+                border-radius: 0px;
+            }
+
+            img.forza.horizon {
+                margin-left: -100px;
+                clip-path: polygon(0 0, 100% 0%, 75% 100%, 0% 100%);
+                border-radius: 0 0 0 125px;
+            }
+
+            img.crisom-desert {
+                margin-left: -125px;
+                clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+            }
+
+            img.batman {
+                margin-left: -125px;
+                clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+            }
+
+            img.first-light{
+                margin-left: -120px;
+                clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+            } 
+
+            img.resident-evil {
+                margin-left: -185px;
+                clip-path: polygon(41% 0, 100% 0, 100% 100%, 17% 100%);
+            }
+
+                .inicio {
+                    padding: 50px;
+                    background-color: #0056d6;
+                    margin: 25px;
+                    border-radius: 10px;
+                    transition: transform 0.3s ease;
+                }
+                    .inicio:hover {
+                        transform: scale(1.03);
+                    }
+
+                    .inicio h2 {
+                        margin-bottom: 10px;
+                        font-size: 1.8rem;
+                        cursor: pointer;
+                        user-select: none;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                    }
+
+                    .inicio h2 spam {
+                        font-size: 1.5rem;
+                        transition: transform 0.3s ease;
+                    }
+
+                    .inicio h2.colapsed spam {
+                        transform: rotate(-90deg);
+                    }
+
+                    .details {
+                        margin-top: 15px;
+                        line-height: 1.5;
+                        display: none;
+                        color: #111111;
+                    }
+                    
+                    .details ul {
+                        margin-top: 10px;
+                        list-style-type: disc;
+                        padding-left: 20px;
+                    }   
+
+                .sites {
+                    display: flex;
+                    gap: 10px;
+                    margin-top: 20px;
+                }
+                
+                button {
+                    padding: 10px 20px;
+                    background-color: #111111;
+                    color: #ffffff;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+
+                    button a {
+                        background-color: #111111;
+                        color: #003f91;
+                        text-decoration: none;
+                        font-weight: 600;
+                    }
+
+            .lançamentos{
+                padding: 50px;
+                background-color: #288f00;
+                margin: 25px;
+                border-radius: 10px;
+                transition: transform 0.3s ease;
+            }
+
+            .lançamentos:hover {
+                transform: scale(1.03);
+            }
+
+            .lançamentos h2 {
+                        margin-bottom: 10px;
+                        font-size: 1.8rem;
+                        cursor: pointer;
+                        user-select: none;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                    }
+
+                    .lançamentos h2 spam {
+                        font-size: 1.5rem;
+                        transition: transform 0.3s ease;
+                    }
+
+                    .lançamentos h2.colapsed spam {
+                        transform: rotate(-90deg);
+                    }
+
+                    .details {
+                        margin-top: 15px;
+                        line-height: 1.5;
+                        display: none;
+                        color: #111111;
+                    }
+                    
+                    .details ul {
+                        margin-top: 10px;
+                        list-style-type: disc;
+                        padding-left: 20px;
+                    }
+
+            .lançamentos ul {
+                list-style-type: disc;
+            }
+
+            .lançamentos li {
+                padding: 5px;
+            }
+
+            .quote{
+                padding: 50px;
+                background-color: #009ccc;
+                margin: 25px;
+                border-radius: 10px;
+                transition: transform 0.3s ease;
+            }
+
+            .quote:hover {
+                transform: scale(1.03);
+            }
+
+            .quote h2 {
+                        margin-bottom: 10px;
+                        font-size: 1.8rem;
+                        cursor: pointer;
+                        user-select: none;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                    }
+
+                    .quote h2 spam {
+                        font-size: 1.5rem;
+                        transition: transform 0.3s ease;
+                    }
+
+                    .quote h2.colapsed spam {
+                        transform: rotate(-90deg);
+                    }
+
+                    .details {
+                        margin-top: 15px;
+                        line-height: 1.5;
+                        display: none;
+                        color: #111111;
+                    }
+                    
+                    .details ul {
+                        margin-top: 10px;
+                        list-style-type: disc;
+                        padding-left: 20px;
+                    }
+
+            .noticia{
+                padding: 50px;
+                background-color: #ce0000;
+                margin: 25px;
+                border-radius: 10px;
+                transition: transform 0.3s ease;
+            }
+
+            .noticia:hover {
+                transform: scale(1.03);
+            }
+
+            .noticia h2 {
+                        margin-bottom: 10px;
+                        font-size: 1.8rem;
+                        cursor: pointer;
+                        user-select: none;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                    }
+
+                    .noticia h2 spam {
+                        font-size: 1.5rem;
+                        transition: transform 0.3s ease;
+                    }
+
+                    .noticia h2.colapsed spam {
+                        transform: rotate(-90deg);
+                    }
+
+                    .details {
+                        margin-top: 15px;
+                        line-height: 1.5;
+                        display: none;
+                        color: #111111;
+                    }
+                    
+                    .details ul {
+                        margin-top: 10px;
+                        list-style-type: disc;
+                        padding-left: 20px;
+                    }
+
+            footer {
+                text-align: center;
+                padding: 10px;
+                background-color: #191a1a;
+                color: #ffffffc4;
+            }
+    </style>
+</head>
+<body>
+    <header id="hdr">
+        <div class="logo">Notícias do mês sobre o mundo gamer</div>
+        <div class="links">
+            <ul>
+                <li><a href="#hdr">Inicio</a></li>
+                <li><a href="#inf">Lançamentos</a></li>
+                <li><a href="#qt">Video Games</a></li>
+                <li><a href="#acontecimentos">Acontecimentos</a></li>
+            </ul>
+        </div>
+    </header>
+    <img class="forza horizon" src="forza-horizon-6-megathread-everything-you-need-to-know-v0-4roesfo91yeg1.webp">
+    <img class="crisom-desert" src="found-the-coolest-amphibian-right-after-the-rain-v0-l094p9kbl83h1.webp">
+    <img class="batman" src="ptvh9tl4xdk0yjufhlxu.webp">
+    <img class="first-light" src="007-first-light-game-2025-nz.webp">
+    <img class="resident-evil" src="apps.17229.13864881897447804.fc38dfae-6322-44e5-acfa-7e47d254e044.webp">
+        <section id="hdr" class="inicio">
+            <h2>Inicio<spam></spam></h2>
+            <div class="details">
+                <p>Aqui vamos falar sobre o que aconteceu no mundo gamer como irei falar sobre lançamentos
+                   a proxima geração de consoles e acontecimentos que como e isso que voce vera aqui.</p>
+                   <p>sites dos consoles</p>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+            <div class="sites">
+                <button><a href="https://www.playstation.com/pt-br/" target="_blank">PlayStation</a></button>
+                <button><a href="https://www.xbox.com/pt-br" target="_blank">Xbox</a></button>
+                <button><a href="https://www.nintendo.com/pt-br/" target="_blank">Nintendo</a></button>
+                <button><a href="https://store.steampowered.com/" target="_blank">Steam</a></button>
+            </div>
+        </div>
+        </section>
+
+    <div class="lançamentos" id="inf">
+        <h2>Lançamentos</h2>
+        <div class="details">
+            <b>Principais lançamentos do mes</b>
+            <ul>
+                <li>Forza Horizon 6</li>
+                <li>Avatar Legends: The Fighting Game</li>
+                <li>Lego Batman:legacy of the Dark Knight</li>
+                <li>007 First Light</li>
+            </ul>
+        <div>
+            <b>lançamentos do ano</b>
+            <ul>
+                <li>Animal Crossing: New Horizons</li>
+                <li>Arknights: Endfield</li>
+                <li>Nioh 3</li>
+                <li>Dragon Quest VII Reimagined</li>
+                <li>Resident Evil Requiem</li>
+                <li>Crimson Desert</li>
+                <li>WWE 2K26</li>
+                <li>Super Mario Bros. Wonder</li>
+                <li>Forza Horizon 6</li>
+                <li>007: First Light</li>
+                <li>Lego Batman: Legacy of the Dark Knight</li>
+                <li>Metal Gear Solid: Master Collection Vol. 2</li>
+                <li>Avatar Legends: The Fighting Game</li>
+                <li>Indiana Jones e o Grande Círculo</li>
+            </ul>
+        </div>
+    </div>
+    </div>
+    <div class="quote" id="qt">
+        <h2>Video Games</h2>
+        <div class="details">
+            <b>Principais consoles esperados para 2026</b>
+            <p>Os principais consoles que estão previstos para ser lançados, são o console da Sony
+                  Playstation 6  que parece ser uma evolução do playstation 5,<br>
+                 O projeto principal da microsoft e o Projeto Helix 
+                 que parece ser a junção de um console com um pc pelas informaçoes vazadas,<br>
+                 O console mais aguardado e o Steam Machine,
+                 que parece ser um mini pc para ser usado na sala de estar.</p>
+        </div>
+    </div>
+    <div id="acontecimentos" class="noticia">
+        <h2>Acontecimentos</h2>
+        <div class="details">
+            <b>Principais acontecimentos com os Consoles</b>
+            <p>Principais acontecimentos com a Playstation</p>
+                <p> os principais foram o reajuste de preços e decaimento das vendas por causa do aumento,
+                  anunciamento da volta do state of play.</p>
+            <p>Principais acontecimentos com a xbox</p>
+            <p>Os principais acontecimentos foram a crise na venda de hardware
+               que fez eles focarem mais em vender sistemas clounds para PCs e TVs,<br>
+              e a xbox anucia data da sua apresentação anual o games showcase o gamepass
+                mais caro da xbox recebeu bastante adição como Day One.</p>
+            <b>Principais acontecimentos no mundo dos PCs</b>
+            <p>Em 2026 os PCs estão vindo intregados com NPUs que deixa usar IA localmente sem precisar da nuvem e os 
+                processadores estão tendo mais desempenho alcaçando ate 30 horas de bateria em notebooks,<br>
+                e o mercado dos PCs que ja vem pre-montados esta em crise por causa da escassez de memoria RAM pois elas estão
+                sendo usadas em massa para fazer IAs<br> e possivel que os PCs podem retornar a o padrão de 8gb de ram e o laçamento
+                da uma nova placa da Nvidia a RTX 5000 foi feita principalmente para o escritorio e tem um desempenho muito bom.</p>
+        </div>
+    </div>
+    <footer>
+        <p>Copyright © 2026 Notícias do Mundo Gamer. Todos os direitos reservados.</p>
+    </footer>
+<script>
+     document.querySelectorAll('.inicio h2').forEach(title => {
+            title.addEventListener('click', () => {
+                const details = title.nextElementSibling;
+                const icon = title.querySelector('span');
+                if (details.style.display === 'block') {
+                    details.style.display = 'none';
+                    title.classList.remove('collapsed');
+                } else {
+                    details.style.display = 'block';
+                    title.classList.add('collapsed');
+                }
+            });
+        });
+
+        // Navegação suave para âncoras
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+         document.querySelectorAll('.lançamentos h2').forEach(title => {
+            title.addEventListener('click', () => {
+                const details = title.nextElementSibling;
+                const icon = title.querySelector('span');
+                if (details.style.display === 'block') {
+                    details.style.display = 'none';
+                    title.classList.remove('collapsed');
+                } else {
+                    details.style.display = 'block';
+                    title.classList.add('collapsed');
+                }
+            });
+        });
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+         document.querySelectorAll('.quote h2').forEach(title => {
+            title.addEventListener('click', () => {
+                const details = title.nextElementSibling;
+                const icon = title.querySelector('span');
+                if (details.style.display === 'block') {
+                    details.style.display = 'none';
+                    title.classList.remove('collapsed');
+                } else {
+                    details.style.display = 'block';
+                    title.classList.add('collapsed');
+                }
+            });
+        });
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+         document.querySelectorAll('.noticia h2').forEach(title => {
+            title.addEventListener('click', () => {
+                const details = title.nextElementSibling;
+                const icon = title.querySelector('span');
+                if (details.style.display === 'block') {
+                    details.style.display = 'none';
+                    title.classList.remove('collapsed');
+                } else {
+                    details.style.display = 'block';
+                    title.classList.add('collapsed');
+                }
+            });
+        });
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+</script>
+</body>
+</html>
